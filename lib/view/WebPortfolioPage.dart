@@ -518,7 +518,8 @@ class _WebPortfolioPageState extends State<WebPortfolioPage> {
     Navigator.push(
       context,
       MaterialPageRoute(
-        builder: (context) => const PdfViewerScreen(assetPath: 'assets/mohammed_shaheen_pk.pdf'),
+        builder: (context) =>
+            const PdfViewerScreen(assetPath: 'assets/mohammed_shaheen_pk.pdf'),
       ),
     );
   }
@@ -778,6 +779,24 @@ class _WebPortfolioPageState extends State<WebPortfolioPage> {
         "desc":
             "Vertex Broking App is an all-in-one stock market and investment platform offering real-time market data for stocks, F&O, and mutual funds. The app provides community insights, detailed market reports with view and download options, and live trading features including open and close trades. Users can open a Demat account in minutes directly within the app, making investing simple, fast, and secure",
         "tech": "Flutter • Get-x  • Clean Architecture • Firebase ",
+        "link": "https://github.com/shaheensha-007",
+      },
+
+      {
+        "title": "Kochi Escape – Temple Run Inspired Adventure Game",
+        "desc":
+            "Kochi Escape is an exciting adventure game inspired by the popular endless-runner concept of Temple Run, featuring a theme based on Kochi, Kerala. The project focuses on creating an engaging gameplay experience with smooth character movement, animated actions, interactive obstacles, and a dynamic game environment.The application uses Flutter and the Flame game engine to develop game mechanics, render game elements, and manage player interactions. AnimationController is used to handle specific animations and transitions, helping create smooth visual effects and responsive gameplay. REST APIs can be integrated to retrieve or submit game-related information, such as player profiles, scores, leaderboard data, or other dynamic content, depending on the backend implementation.The game is designed to provide an immersive running experience where players navigate through the game environment, avoid obstacles, and aim to achieve higher scores. Its architecture can be extended with additional levels, collectible items, sound effects, power-ups, score tracking, and other interactive features.",
+        "tech":
+            "Flutter • Firebase • Bloc • REST API • Flame Game Engine • AnimationController",
+        "link": "https://github.com/shaheensha-007",
+      },
+
+      {
+        "title": "AI_Generator_Outfits – AI-Powered Outfit Generator",
+        "desc":
+            "AI_Generator_Outfits is an innovative AI-powered fashion application developed using Flutter that transforms user images into futuristic, stylish, and creative outfit designs through advanced prompt-based image generation and transformation. The application combines artificial intelligence with modern mobile app development to provide users with an interactive and personalized fashion experience.The app allows users to authenticate securely using Google Authentication and access its features through a simple, user-friendly interface. By leveraging Gemini AI and AI-powered image transformation workflows, the application is designed to help users explore different clothing styles, futuristic fashion concepts, creative outfit combinations, and personalized visual appearances based on their uploaded images and text prompts.Flutter is used to build a responsive cross-platform mobile application, while GetX manages application state, navigation, and dependency injection. Firebase supports authentication and other configured backend services. REST API integration enables communication with external services for AI processing, image generation, and related application functionality, depending on the connected API implementation.AnimationController is used to create smooth animations, transitions, and interactive UI elements, improving the overall user experience. Google Stitch is used as a UI/UX design aid to explore modern layouts and visually appealing interface concepts, helping create a clean and futuristic fashion application design.The application aims to make AI-assisted fashion exploration more accessible by allowing users to experiment with different outfit ideas without physically trying on multiple clothing combinations. Its modular structure can be extended with additional features such as image history, saved outfit collections, personalized prompts, image downloads, and sharing generated designs.",
+        "tech":
+            "Flutter • Firebase • Bloc • REST API • Google Authentication • AnimationController • Google Stitch • Gemini AI ",
         "link": "https://github.com/shaheensha-007",
       },
     ];
